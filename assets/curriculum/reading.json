@@ -1,0 +1,49 @@
+{
+  "dialogues": [
+    {"id":"tea","title":"At a tea stall","turns":[
+      {"hi":"आप क्या लेंगे?","ro":"Aap kya lenge?","en":"What will you have?","choices":[["एक कप चाय, कृपया।","Ek kap chaay, kripya.","One cup of tea, please.",1],["स्टेशन कहाँ है?","Steshan kahaan hai?","Where is the station?",null]]},
+      {"hi":"चीनी डालूँ?","ro":"Cheeni daaloon?","en":"Shall I add sugar?","choices":[["हाँ, थोड़ी सी।","Haan, thodi si.","Yes, a little.",2],["नहीं, बिना चीनी के।","Nahin, bina cheeni ke.","No, without sugar.",2]]},
+      {"hi":"ये लीजिए, आपकी चाय।","ro":"Ye leejiye, aapki chaay.","en":"Here is your tea.","choices":[["धन्यवाद।","Dhanyavaad.","Thank you.",3]]}
+    ]},
+    {"id":"directions","title":"Finding the station","turns":[
+      {"hi":"जी, बताइए।","ro":"Ji, bataaiye.","en":"Yes, how can I help?","choices":[["स्टेशन कहाँ है?","Steshan kahaan hai?","Where is the station?",1],["चाय ठंडी है।","Chaay thandi hai.","The tea is cold.",null]]},
+      {"hi":"सीधे जाइए, फिर बाएँ मुड़िए।","ro":"Seedhe jaaiye, phir baayen mudiye.","en":"Go straight, then turn left.","choices":[["क्या स्टेशन पास है?","Kya steshan paas hai?","Is the station nearby?",2],["बहुत धन्यवाद।","Bahut dhanyavaad.","Thank you very much.",3]]},
+      {"hi":"हाँ, पाँच मिनट लगेंगे।","ro":"Haan, paanch minat lagenge.","en":"Yes, it will take five minutes.","choices":[["ठीक है, धन्यवाद।","Theek hai, dhanyavaad.","All right, thank you.",3]]}
+    ]},
+    {"id":"shop","title":"Buying a shirt","turns":[
+      {"hi":"आपको क्या चाहिए?","ro":"Aapko kya chaahiye?","en":"What do you need?","choices":[["मुझे एक नई कमीज़ चाहिए।","Mujhe ek nayi kameez chaahiye.","I need a new shirt.",1],["मुझे एक नया कमीज़ चाहिए।","Mujhe ek naya kameez chaahiye.","I need a new shirt (check agreement).",null]]},
+      {"hi":"यह नीली कमीज़ देखिए।","ro":"Yah neeli kameez dekhiye.","en":"Look at this blue shirt.","choices":[["यह कितने की है?","Yah kitne ki hai?","How much is it?",2],["यह कितने का है?","Yah kitne ka hai?","How much is it? (check agreement).",null]]},
+      {"hi":"पाँच सौ रुपये।","ro":"Paanch sau rupaye.","en":"Five hundred rupees.","choices":[["ठीक है, मैं यह लूँगी।","Theek hai, main yah loongi.","All right, I'll take it. (feminine speaker)",3],["ठीक है, मैं यह लूँगा।","Theek hai, main yah loonga.","All right, I'll take it. (masculine speaker)",3]]}
+    ]},
+    {"id":"doctor","title":"At the clinic","turns":[
+      {"hi":"आपको क्या परेशानी है?","ro":"Aapko kya pareshaani hai?","en":"What is the problem?","choices":[["मेरे सिर में दर्द है।","Mere sir mein dard hai.","I have a headache.",1],["मेरी सिर में दर्द है।","Meri sir mein dard hai.","I have a headache (check agreement).",null]]},
+      {"hi":"यह दवा लीजिए।","ro":"Yah dawa leejiye.","en":"Take this medicine.","choices":[["क्या मैं पानी पी सकती हूँ?","Kya main paani pi sakti hoon?","Can I drink water? (feminine speaker)",2],["क्या मैं पानी पी सकता हूँ?","Kya main paani pi sakta hoon?","Can I drink water? (masculine speaker)",2]]}
+    ]},
+    {"id":"taxi","title":"Taking a taxi","turns":[
+      {"hi":"कहाँ जाना है?","ro":"Kahaan jaana hai?","en":"Where do you want to go?","choices":[["मुझे बाज़ार जाना है।","Mujhe baazaar jaana hai.","I need to go to the market.",1],["चाय पीजिए।","Chaay peejiye.","Have some tea.",null]]},
+      {"hi":"ठीक है, बैठिए।","ro":"Theek hai, baithiye.","en":"All right, get in.","choices":[["कितना समय लगेगा?","Kitna samay lagega?","How long will it take?",2],["कितनी समय लगेगी?","Kitni samay lagegi?","How long will it take? (check agreement).",null]]}
+    ]}
+  ],
+  "stories": [
+    {"id":"book","title":"The new book","lines":[
+      {"hi":"सीता ने एक नई किताब ख़रीदी।","ro":"Seeta ne ek nayi kitaab khareedi.","en":"Sita bought a new book.","words":["book"]},
+      {"hi":"उसने घर में किताब पढ़ी।","ro":"Usne ghar mein kitaab padhi.","en":"She read the book at home.","words":["home","book"]},
+      {"hi":"किताब बहुत अच्छी थी।","ro":"Kitaab bahut achchhi thi.","en":"The book was very good.","words":["book"]}
+    ],"question":"Why does ख़रीदी end in -ee?","answers":["किताब controls the verb","सीता controls the verb","एक controls the verb"],"correct":0,"explanation":"In सीता ने एक नई किताब ख़रीदी, ने marks the subject and किताब is the unmarked feminine object."},
+    {"id":"drink","title":"A hot afternoon","lines":[
+      {"hi":"राम बाज़ार गया।","ro":"Raam baazaar gaya.","en":"Ram went to the market.","words":["market"]},
+      {"hi":"उसने ठंडा पानी पिया।","ro":"Usne thanda paani piya.","en":"He drank cold water.","words":["water"]},
+      {"hi":"सीता ने गर्म चाय पी।","ro":"Seeta ne garm chaay pi.","en":"Sita drank hot tea.","words":["tea"]}
+    ],"question":"Which word controls पी?","answers":["सीता","चाय","गर्म"],"correct":1,"explanation":"चाय is the unmarked feminine object, so पी is the form of the perfective verb."},
+    {"id":"rain","title":"Rain at the station","lines":[
+      {"hi":"सुबह बहुत बारिश हुई।","ro":"Subah bahut baarish hui.","en":"It rained a lot in the morning.","words":["morning","rain"]},
+      {"hi":"मीरा स्टेशन गई।","ro":"Meera steshan gayi.","en":"Meera went to the station.","words":["station"]},
+      {"hi":"उसने एक टिकट लिया।","ro":"Usne ek tikat liya.","en":"She took a ticket.","words":["ticket"]}
+    ],"question":"Why is the verb in लिया masculine?","answers":["टिकट is masculine","स्टेशन controls लिया","मीरा is masculine"],"correct":0,"explanation":"टिकट is an unmarked, masculine direct object following a subject marked with ने."},
+    {"id":"parrot","title":"A bird in the garden","lines":[
+      {"hi":"बगीचे में एक तोता बैठा था।","ro":"Bageeche mein ek tota baitha tha.","en":"A parrot was sitting in the garden.","words":["garden","parrot"]},
+      {"hi":"रीना ने तोते को देखा।","ro":"Reena ne tote ko dekha.","en":"Reena saw the parrot.","words":["parrot"]},
+      {"hi":"फिर एक चिड़िया आई।","ro":"Phir ek chidiya aayi.","en":"Then a bird arrived.","words":["bird"]}
+    ],"question":"What controls आई?","answers":["रीना","चिड़िया","बगीचे"],"correct":1,"explanation":"आना is intransitive here, so the feminine subject चिड़िया controls आई."}
+  ]
+}

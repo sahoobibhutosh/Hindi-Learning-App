@@ -1,0 +1,152 @@
+[
+  {
+    "hi": "नमस्ते।",
+    "ro": "Namaste.",
+    "en": "Hello."
+  },
+  {
+    "hi": "आप कैसे हैं?",
+    "ro": "Aap kaise hain?",
+    "en": "How are you? (to a man)"
+  },
+  {
+    "hi": "आप कैसी हैं?",
+    "ro": "Aap kaisi hain?",
+    "en": "How are you? (to a woman)"
+  },
+  {
+    "hi": "मैं ठीक हूँ।",
+    "ro": "Main theek hoon.",
+    "en": "I'm fine."
+  },
+  {
+    "hi": "मुझे चाय चाहिए।",
+    "ro": "Mujhe chaay chaahiye.",
+    "en": "I'd like tea."
+  },
+  {
+    "hi": "एक कप चाय, कृपया।",
+    "ro": "Ek kap chaay, kripya.",
+    "en": "One cup of tea, please."
+  },
+  {
+    "hi": "बिना चीनी के, कृपया।",
+    "ro": "Bina cheeni ke, kripya.",
+    "en": "Without sugar, please."
+  },
+  {
+    "hi": "यह कितने का है?",
+    "ro": "Yah kitne ka hai?",
+    "en": "How much is this? (masculine item)"
+  },
+  {
+    "hi": "यह कितने की है?",
+    "ro": "Yah kitne ki hai?",
+    "en": "How much is this? (feminine item)"
+  },
+  {
+    "hi": "स्टेशन कहाँ है?",
+    "ro": "Steshan kahaan hai?",
+    "en": "Where is the station?"
+  },
+  {
+    "hi": "सीधे जाइए।",
+    "ro": "Seedhe jaaiye.",
+    "en": "Go straight."
+  },
+  {
+    "hi": "बाएँ मुड़िए।",
+    "ro": "Baayen mudiye.",
+    "en": "Turn left."
+  },
+  {
+    "hi": "दाएँ मुड़िए।",
+    "ro": "Daayen mudiye.",
+    "en": "Turn right."
+  },
+  {
+    "hi": "मुझे मदद चाहिए।",
+    "ro": "Mujhe madad chaahiye.",
+    "en": "I need help."
+  },
+  {
+    "hi": "मेरे सिर में दर्द है।",
+    "ro": "Mere sir mein dard hai.",
+    "en": "I have a headache."
+  },
+  {
+    "hi": "क्या आप धीरे बोल सकते हैं?",
+    "ro": "Kya aap dheere bol sakte hain?",
+    "en": "Could you speak slowly? (to a man)"
+  },
+  {
+    "hi": "फिर से कहिए, कृपया।",
+    "ro": "Phir se kahiye, kripya.",
+    "en": "Please say it again."
+  },
+  {
+    "hi": "धन्यवाद।",
+    "ro": "Dhanyavaad.",
+    "en": "Thank you."
+  },
+  {
+    "hi": "फिर मिलेंगे।",
+    "ro": "Phir milenge.",
+    "en": "See you again."
+  },
+  {
+    "hi": "मुझे समझ में नहीं आया।",
+    "ro": "Mujhe samajh mein nahin aaya.",
+    "en": "I didn't understand."
+  },
+  {
+    "hi": "मैं हिंदी सीख रहा हूँ।",
+    "ro": "Main Hindi seekh raha hoon.",
+    "en": "I'm learning Hindi. (masculine)"
+  },
+  {
+    "hi": "मैं हिंदी सीख रही हूँ।",
+    "ro": "Main Hindi seekh rahi hoon.",
+    "en": "I'm learning Hindi. (feminine)"
+  },
+  {
+    "hi": "मुझे एक टिकट चाहिए।",
+    "ro": "Mujhe ek tikat chaahiye.",
+    "en": "I need one ticket."
+  },
+  {
+    "hi": "गाड़ी कब आएगी?",
+    "ro": "Gaadi kab aayegi?",
+    "en": "When will the vehicle arrive?"
+  },
+  {
+    "hi": "यह बस कहाँ जाती है?",
+    "ro": "Yah bas kahaan jaati hai?",
+    "en": "Where does this bus go?"
+  },
+  {
+    "hi": "इसका रंग क्या है?",
+    "ro": "Iska rang kya hai?",
+    "en": "What color is it?"
+  },
+  {
+    "hi": "क्या यह नई है?",
+    "ro": "Kya yah nayi hai?",
+    "en": "Is it new? (feminine item)"
+  },
+  {
+    "hi": "क्या यह नया है?",
+    "ro": "Kya yah naya hai?",
+    "en": "Is it new? (masculine item)"
+  },
+  {
+    "hi": "आपका नाम क्या है?",
+    "ro": "Aapka naam kya hai?",
+    "en": "What is your name?"
+  },
+  {
+    "hi": "थोड़ा पानी दीजिए।",
+    "ro": "Thoda paani deejiye.",
+    "en": "Please give me some water."
+  }
+]

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.local
+.expo/
+/android/
+.gradle/
+*.jks
+*.keystore
+.agents/skills/
+modules/**/build/
+*.p12

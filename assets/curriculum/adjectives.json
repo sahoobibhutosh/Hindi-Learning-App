@@ -1,0 +1,262 @@
+[
+  {
+    "id": "good",
+    "m": "अच्छा",
+    "f": "अच्छी",
+    "p": "अच्छे",
+    "mr": "achchha",
+    "fr": "achchhi",
+    "pr": "achchhe",
+    "en": "good"
+  },
+  {
+    "id": "big",
+    "m": "बड़ा",
+    "f": "बड़ी",
+    "p": "बड़े",
+    "mr": "bada",
+    "fr": "badi",
+    "pr": "bade",
+    "en": "big"
+  },
+  {
+    "id": "small",
+    "m": "छोटा",
+    "f": "छोटी",
+    "p": "छोटे",
+    "mr": "chhota",
+    "fr": "chhoti",
+    "pr": "chhote",
+    "en": "small"
+  },
+  {
+    "id": "new",
+    "m": "नया",
+    "f": "नई",
+    "p": "नए",
+    "mr": "naya",
+    "fr": "nayi",
+    "pr": "naye",
+    "en": "new"
+  },
+  {
+    "id": "old",
+    "m": "पुराना",
+    "f": "पुरानी",
+    "p": "पुराने",
+    "mr": "puraana",
+    "fr": "puraani",
+    "pr": "puraane",
+    "en": "old"
+  },
+  {
+    "id": "cold",
+    "m": "ठंडा",
+    "f": "ठंडी",
+    "p": "ठंडे",
+    "mr": "thanda",
+    "fr": "thandi",
+    "pr": "thande",
+    "en": "cold"
+  },
+  {
+    "id": "black",
+    "m": "काला",
+    "f": "काली",
+    "p": "काले",
+    "mr": "kaala",
+    "fr": "kaali",
+    "pr": "kaale",
+    "en": "black"
+  },
+  {
+    "id": "sweet",
+    "m": "मीठा",
+    "f": "मीठी",
+    "p": "मीठे",
+    "mr": "meetha",
+    "fr": "meethi",
+    "pr": "meethe",
+    "en": "sweet"
+  },
+  {
+    "id": "expensive",
+    "m": "महँगा",
+    "f": "महँगी",
+    "p": "महँगे",
+    "mr": "mahanga",
+    "fr": "mahangi",
+    "pr": "mahange",
+    "en": "expensive"
+  },
+  {
+    "id": "cheap",
+    "m": "सस्ता",
+    "f": "सस्ती",
+    "p": "सस्ते",
+    "mr": "sasta",
+    "fr": "sasti",
+    "pr": "saste",
+    "en": "cheap"
+  },
+  {
+    "id": "dirty",
+    "m": "गंदा",
+    "f": "गंदी",
+    "p": "गंदे",
+    "mr": "ganda",
+    "fr": "gandi",
+    "pr": "gande",
+    "en": "dirty"
+  },
+  {
+    "id": "long",
+    "m": "लंबा",
+    "f": "लंबी",
+    "p": "लंबे",
+    "mr": "lamba",
+    "fr": "lambi",
+    "pr": "lambe",
+    "en": "long"
+  },
+  {
+    "id": "round",
+    "m": "गोल",
+    "f": "गोल",
+    "p": "गोल",
+    "mr": "gol",
+    "fr": "gol",
+    "pr": "gol",
+    "en": "round"
+  },
+  {
+    "id": "beautiful",
+    "m": "सुंदर",
+    "f": "सुंदर",
+    "p": "सुंदर",
+    "mr": "sundar",
+    "fr": "sundar",
+    "pr": "sundar",
+    "en": "beautiful"
+  },
+  {
+    "id": "clean",
+    "m": "साफ़",
+    "f": "साफ़",
+    "p": "साफ़",
+    "mr": "saaf",
+    "fr": "saaf",
+    "pr": "saaf",
+    "en": "clean"
+  },
+  {
+    "id": "hot",
+    "m": "गर्म",
+    "f": "गर्म",
+    "p": "गर्म",
+    "mr": "garm",
+    "fr": "garm",
+    "pr": "garm",
+    "en": "hot"
+  },
+  {
+    "id": "red",
+    "m": "लाल",
+    "f": "लाल",
+    "p": "लाल",
+    "mr": "laal",
+    "fr": "laal",
+    "pr": "laal",
+    "en": "red"
+  },
+  {
+    "id": "happy",
+    "m": "खुश",
+    "f": "खुश",
+    "p": "खुश",
+    "mr": "khush",
+    "fr": "khush",
+    "pr": "khush",
+    "en": "happy"
+  },
+  {
+    "id": "sad",
+    "m": "उदास",
+    "f": "उदास",
+    "p": "उदास",
+    "mr": "udaas",
+    "fr": "udaas",
+    "pr": "udaas",
+    "en": "sad"
+  },
+  {
+    "id": "fast",
+    "m": "तेज़",
+    "f": "तेज़",
+    "p": "तेज़",
+    "mr": "tez",
+    "fr": "tez",
+    "pr": "tez",
+    "en": "fast"
+  },
+  {
+    "id": "strong",
+    "m": "मज़बूत",
+    "f": "मज़बूत",
+    "p": "मज़बूत",
+    "mr": "mazboot",
+    "fr": "mazboot",
+    "pr": "mazboot",
+    "en": "strong"
+  },
+  {
+    "id": "wet",
+    "m": "गीला",
+    "f": "गीली",
+    "p": "गीले",
+    "mr": "geela",
+    "fr": "geeli",
+    "pr": "geele",
+    "en": "wet"
+  },
+  {
+    "id": "dry",
+    "m": "सूखा",
+    "f": "सूखी",
+    "p": "सूखे",
+    "mr": "sookha",
+    "fr": "sookhi",
+    "pr": "sookhe",
+    "en": "dry"
+  },
+  {
+    "id": "light",
+    "m": "हल्का",
+    "f": "हल्की",
+    "p": "हल्के",
+    "mr": "halka",
+    "fr": "halki",
+    "pr": "halke",
+    "en": "light"
+  },
+  {
+    "id": "blue",
+    "m": "नीला",
+    "f": "नीली",
+    "p": "नीले",
+    "mr": "neela",
+    "fr": "neeli",
+    "pr": "neele",
+    "en": "blue"
+  },
+  {
+    "id": "yellow",
+    "m": "पीला",
+    "f": "पीली",
+    "p": "पीले",
+    "mr": "peela",
+    "fr": "peeli",
+    "pr": "peele",
+    "en": "yellow"
+  }
+]

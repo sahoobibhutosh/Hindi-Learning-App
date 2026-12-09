@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Grammatical gender",
+    "kicker": "FIRST STEPS",
+    "topic": "gender",
+    "focus": "phone book water tea room road",
+    "intro": "Hindi gives nouns grammatical gender. Learn each noun alongside a phrase you can remember."
+  },
+  {
+    "title": "Everyday objects",
+    "kicker": "AROUND YOU",
+    "topic": "gender",
+    "focus": "door book phone chair window key bag table",
+    "intro": "Start with objects you can name around your home."
+  },
+  {
+    "title": "At the table",
+    "kicker": "FOOD & DRINK",
+    "topic": "meaning",
+    "focus": "water tea milk food bread spoon bowl plate cup dal",
+    "intro": "Learn the words you will see and hear at a Hindi-speaking table."
+  },
+  {
+    "title": "Ending patterns",
+    "kicker": "SPOT THE CLUES",
+    "topic": "pattern",
+    "focus": "room door banana chair window key kurta sari",
+    "intro": "An -aa ending often points to masculine and -ee often points to feminine. Treat these as clues."
+  },
+  {
+    "title": "Gender exceptions",
+    "kicker": "TRICKY WORDS",
+    "topic": "exception",
+    "focus": "water elephant person pearl curd ghee language hope air medicine world",
+    "intro": "Listen for the whole phrase. पानी takes masculine agreement even though it ends in -ee."
+  },
+  {
+    "title": "My phone, my book",
+    "kicker": "POSSESSIVES",
+    "topic": "possessive",
+    "focus": "phone book shoe shirt bag hat cup plate",
+    "intro": "The thing you own controls मेरा, मेरी or मेरे. The owner's gender does not change the form."
+  },
+  {
+    "title": "Adjective agreement",
+    "kicker": "DESCRIBE IT",
+    "topic": "adjective",
+    "focus": "room book phone shirt bag car cup road",
+    "intro": "अच्छा changes with the noun. सुंदर keeps the same form."
+  },
+  {
+    "title": "Body and clothing",
+    "kicker": "DESCRIBE YOURSELF",
+    "topic": "gender",
+    "focus": "eye hand nose head leg ear face foot shirt hat sari jacket",
+    "intro": "Learn body and clothing words in short phrases so their agreements stick."
+  },
+  {
+    "title": "Who owns it?",
+    "kicker": "का · की · के",
+    "topic": "of",
+    "focus": "phone book shoe car room shirt bag",
+    "intro": "In राम की किताब, किताब controls की. राम is the owner, regardless of which agreement you choose."
+  },
+  {
+    "title": "Plurals and obliques",
+    "kicker": "MORE THAN ONE",
+    "topic": "oblique",
+    "focus": "room book shoe road door chair window",
+    "intro": "After postpositions such as में, use the oblique noun form. An inflecting masculine adjective then takes -e."
+  },
+  {
+    "title": "Things you do",
+    "kicker": "PRESENT HABITUAL",
+    "topic": "habitual",
+    "focus": "read go eat sleep drink write",
+    "intro": "Habitual forms such as पढ़ता and पढ़ती follow the subject. The object does not decide the ending."
+  },
+  {
+    "title": "What is happening?",
+    "kicker": "PRESENT PROGRESSIVE",
+    "topic": "progressive",
+    "focus": "read go eat sleep drink write",
+    "intro": "In पढ़ रहा हूँ, the person reading controls रहा."
+  },
+  {
+    "title": "Daily routines",
+    "kicker": "EVERYDAY HINDI",
+    "topic": "habitual",
+    "focus": "sleep go come drink read write walk sit",
+    "intro": "Build short sentences about what people usually do."
+  },
+  {
+    "title": "Things that happened",
+    "kicker": "PAST INTRANSITIVE",
+    "topic": "intransitive",
+    "focus": "go come sleep sit walk",
+    "intro": "With verbs such as जाना and आना, the subject controls agreement in the perfective."
+  },
+  {
+    "title": "The ने switch",
+    "kicker": "PAST TRANSITIVE",
+    "topic": "perfective",
+    "focus": "read drink eat see write buy hear",
+    "intro": "When the subject has ने, a common transitive perfective agrees with its unmarked direct object."
+  },
+  {
+    "title": "When को changes it",
+    "kicker": "DEFAULT AGREEMENT",
+    "topic": "default",
+    "focus": "see read buy",
+    "intro": "राम ने सीता को देखा uses the masculine singular default because सीता is marked with को."
+  },
+  {
+    "title": "Modern Hindi",
+    "kicker": "ENGLISH LOANWORDS",
+    "topic": "loan",
+    "focus": "phone laptop computer bus train motorcar bike ticket film video photo file meeting office school app",
+    "intro": "Borrowed nouns also take grammatical gender. Some vary by speaker and region."
+  },
+  {
+    "title": "Ideas and feelings",
+    "kicker": "ABSTRACT NOUNS",
+    "topic": "meaning",
+    "focus": "language hope fear anger love work help need thought happiness life",
+    "intro": "Even feelings and abstract ideas can have grammatical gender."
+  },
+  {
+    "title": "Hindi in conversation",
+    "kicker": "OUT IN THE WORLD",
+    "topic": "conversation",
+    "focus": "tea shop market medicine station",
+    "intro": "Read exchanges for ordering tea, asking directions and buying essentials."
+  },
+  {
+    "title": "Mixed mastery",
+    "kicker": "PUT IT TOGETHER",
+    "topic": "mixed",
+    "focus": "phone book water tea read drink eat go",
+    "intro": "Look for the controller first. The subject, object and possessed noun each control different forms."
+  }
+]
