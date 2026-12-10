@@ -73,6 +73,15 @@ async function refresh() {
     session: session ? JSON.parse(session.json) as Session : null });
 }
 
+async function seedRows(db: SQLiteDatabase, table: 'nouns' | 'units' | 'lessons' | 'exercises', rows: (string | number | null)[][]) {
+  const batchSize = 100;
+  for (let start = 0; start < rows.length; start += batchSize) {
+    const batch = rows.slice(start, start + batchSize);
+    const placeholders = batch.map(row => `(${row.map(() => '?').join(',')})`).join(',');
+    await db.runAsync(`INSERT OR REPLACE INTO ${table} VALUES ${placeholders}`, batch.flat());
+  }
+}
+
 export async function initialize() {
   try {
     const db = await database();
@@ -86,12 +95,10 @@ export async function initialize() {
       }
       const curriculum = await tx.getFirstAsync<{ value: string }>("SELECT value FROM curriculum_meta WHERE key='version'");
       if (curriculum?.value !== curriculumVersion) {
-        for (const n of nouns) await tx.runAsync('INSERT OR REPLACE INTO nouns VALUES (?, ?, ?, ?, ?)', n.id, n.hi, n.ro, n.en, n.gender);
-        for (const u of units) {
-          await tx.runAsync('INSERT OR REPLACE INTO units VALUES (?, ?)', u.id, u.title);
-          for (let stage = 0; stage < 5; stage++) await tx.runAsync('INSERT OR REPLACE INTO lessons VALUES (?, ?, ?)', `${u.id}:${stage}`, u.id, stage);
-        }
-        for (const q of allExercises) await tx.runAsync('INSERT OR REPLACE INTO exercises VALUES (?, ?, ?)', q.id, q.topic, q.nounId ?? null);
+        await seedRows(tx, 'nouns', nouns.map(n => [n.id, n.hi, n.ro, n.en, n.gender]));
+        await seedRows(tx, 'units', units.map(u => [u.id, u.title]));
+        await seedRows(tx, 'lessons', units.flatMap(u => Array.from({ length: 5 }, (_, stage) => [`${u.id}:${stage}`, u.id, stage])));
+        await seedRows(tx, 'exercises', allExercises.map(q => [q.id, q.topic, q.nounId ?? null]));
         await tx.runAsync("INSERT OR REPLACE INTO curriculum_meta VALUES ('version', ?)", curriculumVersion);
       }
       await tx.execAsync(`PRAGMA user_version = ${version}`);

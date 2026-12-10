@@ -2,9 +2,9 @@
 
 ## Build status
 
-The Android Gradle release build did not finish in the current cloud environment. Maven Central redirected React Native 0.88.2's release AAR to `repo.reactnative.dev`, and the cloud proxy returned HTTP 403. A source-build attempt also encountered a blocked Boost download and a native dependency that still tried to fetch the AAR. The environment draft includes the React Native artifact host under restricted access. The running instance still enforces its previous policy.
+The Gradle release build succeeds with access to the official React Native artifact host, `repo.reactnative.dev`. The signed APK built for arm64-v8a and x86_64 passed APK signature and 16 KB ZIP alignment checks. The packaged manifest omits Internet permission, and the package contains its Hermes bundle.
 
-Expo Prebuild generated the Android project and release configuration. The Android JavaScript export produced a Hermes bundle and local assets. The generated application manifest includes the removal rule for Internet permission and disables Android backup. That is a configuration inspection. The final packaged manifest, APK installation, native speech, notifications, TalkBack, and behavior on a physical device remain unverified.
+A fresh Android 14 emulator installed and launched the release with airplane mode on and Wi-Fi and mobile data off. The test completed onboarding, passed the first lesson with five correct answers and three stars, and confirmed that 107 XP persisted after force-stopping and relaunching the app. The native audio and TalkBack checks still need a device pass.
 
 ## Automated checks
 
